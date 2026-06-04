@@ -37,9 +37,7 @@ app.use('/api/', limiter);
 // ─── Core Middleware ────────────────────────────────────────────────────────
 app.use(cors({
  origin: ['http://localhost:3000', 'https://grocerymern.vercel.app']
-  ,git add .
-git commit -m "Fix CORS to allow Vercel"
-git push origin maincredentials: true,
+  ,credentials: true,
 }));
 
 app.use(express.json({ limit: '10mb' }));
