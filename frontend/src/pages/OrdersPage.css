@@ -1,0 +1,46 @@
+/* src/pages/OrdersPage.css */
+.orders-page { padding: var(--space-8) 0 var(--space-12); }
+.orders-page h1 { font-size: 1.5rem; margin-bottom: 4px; }
+.orders-subtitle { color: var(--color-text-muted); font-size: 0.875rem; margin-bottom: var(--space-6); }
+
+.orders-empty {
+  display:flex; flex-direction:column; align-items:center; gap:var(--space-3);
+  padding:var(--space-12); text-align:center;
+  background:var(--color-surface); border-radius:var(--radius-xl);
+  border:1px dashed var(--color-border);
+}
+.orders-empty svg { font-size:3rem; color:var(--color-text-muted); }
+.orders-empty h3  { font-size:1.125rem; }
+.orders-empty p   { color:var(--color-text-muted); }
+
+.orders-list { display:flex; flex-direction:column; gap:var(--space-3); }
+.order-card {
+  background:var(--color-surface); border:1px solid var(--color-border-light);
+  border-radius:var(--radius-xl); padding:var(--space-5);
+  text-decoration:none; color:inherit; display:block;
+  transition: all var(--transition-fast);
+}
+.order-card:hover { box-shadow:var(--shadow-md); border-color:var(--color-border); }
+.order-card-top {
+  display:flex; align-items:flex-start; justify-content:space-between;
+  margin-bottom:var(--space-4); flex-wrap:wrap; gap:var(--space-3);
+}
+.order-number { font-size:0.9375rem; font-weight:700; color:var(--color-text-primary); font-family:var(--font-heading); }
+.order-date   { font-size:0.8125rem; color:var(--color-text-muted); margin-top:2px; }
+.order-status-badge {
+  padding:4px 12px; border-radius:var(--radius-full);
+  font-size:0.75rem; font-weight:700; font-family:var(--font-heading);
+}
+.order-card-items { display:flex; flex-wrap:wrap; gap:var(--space-2); margin-bottom:var(--space-4); }
+.order-item-chip {
+  padding:3px 10px; background:var(--color-bg);
+  border:1px solid var(--color-border); border-radius:var(--radius-full);
+  font-size:0.75rem; color:var(--color-text-secondary);
+}
+.order-item-chip.more { color:var(--color-text-muted); }
+.order-card-footer { display:flex; align-items:center; justify-content:space-between; }
+.order-total { font-size:1.0625rem; font-weight:800; color:var(--color-text-primary); font-family:var(--font-heading); }
+.order-view  { font-size:0.875rem; font-weight:600; color:var(--color-primary); display:flex; align-items:center; gap:4px; }
+
+.orders-pagination { display:flex; align-items:center; justify-content:center; gap:var(--space-4); margin-top:var(--space-8); }
+.orders-pagination span { font-size:0.875rem; color:var(--color-text-muted); }
